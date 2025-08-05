@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Safar – Rider Splash</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      background: #f6f1e7;
+      margin: 0;
+      font-family: 'Segoe UI', Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .logo {
+      margin-top: 40px;
+      width: 120px;
+      height: 120px;
+    }
+    .tagline {
+      font-size: 1.4rem;
+      color: #228B22;
+      margin-top: 24px;
+      font-weight: 500;
+      text-align: center;
+    }
+    .start-btn {
+      margin-top: 40px;
+      padding: 14px 36px;
+      font-size: 1rem;
+      background: #228B22;
+      color: #fff;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <img class="logo" src="safar_logo.png" alt="Safar Logo">
+  <div class="tagline">Your journey, your way.<br>सफर – आपकी अपनी यात्रा</div>
+  <button class="start-btn" onclick="location.href='web-rider-home.html'">Start</button>
+</body>
+</html>
